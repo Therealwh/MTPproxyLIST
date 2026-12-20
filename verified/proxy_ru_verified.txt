@@ -1,50 +1,47 @@
-# Verified RU Proxies (45)
-# Updated: 2026-12-20 18:55:17 UTC
+# Verified RU Proxies (42)
+# Updated: 2026-12-20 22:12:46 UTC
 # Method: TCP_OK
-# Best ping: 0.086s
+# Best ping: 0.092s
 
-tg://proxy?server=45.38.23.169&port=443&secret=eee2970b9a0d34e958110ee25e8bc8378d6d61696c2e7275
+tg://proxy?server=2.26.98.158&port=443&secret=ee3f354f86e59e2c166c83031772d92d6379612e7275
+tg://proxy?server=217.144.187.230&port=443&secret=ee68ae8284982465dfcb198342d01cdedb6f7a6f6e2e7275
 tg://proxy?server=31.76.241.117&port=9443&secret=ee2728150856860d281b3336589e9e089f7275747562652e7275
+tg://proxy?server=150.241.75.150&port=443&secret=ee79616e6465782e72757f81f31151d7
+tg://proxy?server=193.23.212.185&port=8443&secret=eee6c322fc58a6c7f5dd43477556c25c38786170692e6f7a6f6e2e7275
 tg://proxy?server=191.44.90.214&port=443&secret=ee0a3c55c05f348a0fc2c17b373f9a9157786170692e6f7a6f6e2e7275
-tg://proxy?server=jaderain.kelpmoor.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa95452617669746f2e7275
-tg://proxy?server=linen.heronglade.space&port=8443&secret=eef0320f3c11af5df64664fb1d33d39b47786170692e6f7a6f6e2e7275
-tg://proxy?server=gapolo64.kelpmoor.xyz&port=443&secret=eefa048bc9fcc498244c3c7c8b2c2388d562726f777365722e79616e6465782e7275
-tg://proxy?server=pearl.sorrelbay.xyz&port=8443&secret=ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275
-tg://proxy?server=violet.ashwren.xyz&port=443&secret=ee6fcf868535df2309ee2f6ea5a6563ef962726f777365722e79616e6465782e7275
+tg://proxy?server=birch.ashwren.xyz&port=8443&secret=eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275
+tg://proxy?server=topaz.kelpmoor.xyz&port=8443&secret=eef5ee6a178ac47a38df0cf8dbb619d5f46f7a6f6e2e7275
+tg://proxy?server=ginger.kelpmoor.xyz&port=8443&secret=eefd7fd1e8f728bad75c6c2cbf71854a5262726f777365722e79616e6465782e7275
+tg://proxy?server=31.76.43.200&port=443&secret=ee91d3588c06eb5720dfec98b9b1cbef677368616e676861696175746f2e7275
 tg://proxy?server=ivypixel.ashwren.xyz&port=443&secret=eed0450101fce8281130d2793e5efdcaeb62726f777365722e79616e6465782e7275
-tg://proxy?server=nectarember.kelpmoor.xyz&port=8443&secret=eeb7e968928916916a7bed06e219ce81266f7a6f6e2e7275
 tg://proxy?server=cosmos.kelpmoor.xyz&port=443&secret=eef5ee6a178ac47a38df0cf8dbb619d5f4617669746f2e7275
-tg://proxy?server=fern.sorrelbay.xyz&port=8443&secret=ee98647a841202bfaad8464ac5e6e03a686f7a6f6e2e7275
-tg://proxy?server=stone.kelpmoor.xyz&port=8443&secret=eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275
-tg://proxy?server=trail.ashwren.xyz&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275
-tg://proxy?server=athematic.mydriasis.paco.steatoma.warring.lamidix.com&port=1450&secret=eec94ed77bf66cc3866481beb8cff1fdf0647a656e2e7275
-tg://proxy?server=susu87.sorrelbay.xyz&port=8443&secret=eea642c4bcbaceb5aa415464da57a03a37617669746f2e7275
+tg://proxy?server=silver.kelpmoor.xyz&port=8443&secret=ee2a72fc96a918d760d68fa48783cb17fe6f7a6f6e2e7275
 tg://proxy?server=tide.sorrelbay.xyz&port=8443&secret=ee9c38052c4750fa1cf98a9391caf3eb24786170692e6f7a6f6e2e7275
+tg://proxy?server=silk.kelpmoor.xyz&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275
+tg://proxy?server=thistle.sorrelbay.xyz&port=8443&secret=ee30b31a38258841ebc8f64c7be4f6eb816f7a6f6e2e7275
+tg://proxy?server=neka92.larchmere.xyz&port=8443&secret=eeb26dd44a039e6125d490c0aeaa262559786170692e6f7a6f6e2e7275
+tg://proxy?server=solarprism.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275
+tg://proxy?server=misu42.copperwren.click&port=443&secret=eebeb3cc6e60d47ebe83eccee3c0475a47786170692e6f7a6f6e2e7275
+tg://proxy?server=93.77.165.1&port=443&secret=ee9f9c9180dbe1d442fbe689aed524f60f617669746f2e7275
+tg://proxy?server=diuresis.gents.undereducated.teleseryegroup.com&port=443&secret=eebf59d99c1d5dae0a80d25eaa6f0af5c2647a656e2e7275
+tg://proxy?server=appoint.computistical.exclusive.teleseryerepaly.com&port=443&secret=ee5e64fb768efbb9810d93db43e98ebd23647a656e2e7275
+tg://proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
 tg://proxy?server=brabble.pronate.teehee.teleseryegroup.com&port=443&secret=eef1ca264d6cacfb7b8717d41c96dc2e7d647a656e2e7275
+tg://proxy?server=manginess.northwestern.pimple.teleseryestv.com&port=443&secret=eec6d0feff492259e8e6b8e2bd223b63b0647a656e2e7275
+tg://proxy?server=mighty.outsideness.puerperal.pinoyteleseryeonline.com&port=443&secret=eee86c6306e0f3ec6f6c318b595587fbeb647a656e2e7275
 tg://proxy?server=exudative.uncurl.unprocessed.gmateleserye.com&port=443&secret=eebae98330d9c23d2684a34d3a9848ebe7647a656e2e7275
 tg://proxy?server=cembalo.dorcas.hydrogen.pinoywebtv.com&port=443&secret=ee1181b4783faf900567e3d3d57e4c374d647a656e2e7275
-tg://proxy?server=silk.kelpmoor.xyz&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275
-tg://proxy?server=31.76.43.200&port=443&secret=ee91d3588c06eb5720dfec98b9b1cbef677368616e676861696175746f2e7275
-tg://proxy?server=maraka16.ashwren.xyz&port=443&secret=ee912defad667a620d66dbf5fd0b2a1bcc62726f777365722e79616e6465782e7275
-tg://proxy?server=deltapalm.kelpmoor.xyz&port=8443&secret=ee1b23e2b8b77686e9178974a63cef7b786f7a6f6e2e7275
-tg://proxy?server=nova.heronglade.space&port=443&secret=ee251f38427f89013b28f9114a754ee704786170692e6f7a6f6e2e7275
-tg://proxy?server=89.125.113.8&port=443&secret=eeb9e6c48a8244eecdb64a7422108aebeb79616e6465782e7275
-tg://proxy?server=rubysage.heronglade.space&port=8443&secret=eeea1640a7b0b4eadad9281c30f4b42ca8786170692e6f7a6f6e2e7275
 tg://proxy?server=achromat.bandoleer.middling.teleseryeepisodes.com&port=443&secret=ee0fb42049d10ac4fbec237e2e1e464c6d647a656e2e7275
-tg://proxy?server=93.77.165.1&port=443&secret=ee9f9c9180dbe1d442fbe689aed524f60f617669746f2e7275
-tg://proxy?server=he.fi.2.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d
-tg://proxy?server=cherrylark.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275
-tg://proxy?server=topaz.kelpmoor.xyz&port=8443&secret=eef5ee6a178ac47a38df0cf8dbb619d5f46f7a6f6e2e7275
-tg://proxy?server=meadowriver.heronglade.space&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275
-tg://proxy?server=became.dissenter.houseless.observed.reminiscent.ugara.net&port=18384&secret=ee6d51b6b69a15c40867d5c588bfd0a96b647a656e2e7275
-tg://proxy?server=oak.heronglade.space&port=8443&secret=ee7b7ab3da1b1cf3dad8b26b452df3ba82786170692e6f7a6f6e2e7275
-tg://proxy?server=thistle.sorrelbay.xyz&port=8443&secret=ee30b31a38258841ebc8f64c7be4f6eb816f7a6f6e2e7275
-tg://proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
-tg://proxy?server=mighty.outsideness.puerperal.pinoyteleseryeonline.com&port=443&secret=eee86c6306e0f3ec6f6c318b595587fbeb647a656e2e7275
-tg://proxy?server=ginger.kelpmoor.xyz&port=8443&secret=eefd7fd1e8f728bad75c6c2cbf71854a5262726f777365722e79616e6465782e7275
-tg://proxy?server=birch.ashwren.xyz&port=8443&secret=eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275
-tg://proxy?server=fable.heronglade.space&port=8443&secret=eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275
-tg://proxy?server=orbit.ashwren.xyz&port=8443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac6f7a6f6e2e7275
-tg://proxy?server=dema91.larchmere.xyz&port=443&secret=ee58851f6640315bea58279e83ed6ca84c786170692e6f7a6f6e2e7275
-tg://proxy?server=rimika57.sorrelbay.xyz&port=8443&secret=ee2ad112aa3c927eb2ebec44fd1733cc49786170692e6f7a6f6e2e7275
+tg://proxy?server=rimi88.fernlark.xyz&port=8443&secret=ee3e175e0503b04fc22a65e6b6b60d5d9c786170692e6f7a6f6e2e7275
+tg://proxy?server=bamboohollow.heronglade.space&port=443&secret=eecb583feec28443b065f8a1f3df502eea786170692e6f7a6f6e2e7275
+tg://proxy?server=origin.mossharbor.xyz&port=8443&secret=ee1c0302da542b3dbfa43927dfa654feaf786170692e6f7a6f6e2e7275
+tg://proxy?server=finch.kelpmoor.xyz&port=8443&secret=ee30b31a38258841ebc8f64c7be4f6eb8162726f777365722e79616e6465782e7275
+tg://proxy?server=nova.heronglade.space&port=443&secret=ee251f38427f89013b28f9114a754ee704786170692e6f7a6f6e2e7275
+tg://proxy?server=pomi46.kelpmoor.xyz&port=8443&secret=eef17c22a56cac8bd46d12b91f8f9e102f62726f777365722e79616e6465782e7275
+tg://proxy?server=stone.kelpmoor.xyz&port=8443&secret=eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275
+tg://proxy?server=frost.heronglade.space&port=8443&secret=ee6fadbef58a18996e50991bf44461d55f786170692e6f7a6f6e2e7275
 tg://proxy?server=maple.ashwren.xyz&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a526f7a6f6e2e7275
+tg://proxy?server=193.23.212.127&port=8443&secret=eee37d2ac00492bf7c77672c84a4a00c43786170692e6f7a6f6e2e7275
+tg://proxy?server=193.23.212.114&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52786170692e6f7a6f6e2e7275
+tg://proxy?server=ivoryazure.heronglade.space&port=443&secret=eecb583feec28443b065f8a1f3df502eea786170692e6f7a6f6e2e7275
+tg://proxy?server=deltapalm.kelpmoor.xyz&port=8443&secret=ee1b23e2b8b77686e9178974a63cef7b786f7a6f6e2e7275
